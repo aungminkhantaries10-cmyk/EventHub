@@ -1,0 +1,25 @@
+$kind: http-request
+url: http://127.0.0.1:8000/api/events/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Cybersecurity Conference 2026\",\r
+
+    \    \"description\": \"A conference about cybersecurity and network protection.\",\r
+
+    \    \"category\": 1,\r
+
+    \    \"organizer\": 1,\r
+
+    \    \"attendees\": [],\r
+
+    \    \"price\": \"45.00\",\r
+
+    \    \"max_capacity\": 150,\r
+
+    \    \"is_active\": true\r
+
+    }"
+order: 1000

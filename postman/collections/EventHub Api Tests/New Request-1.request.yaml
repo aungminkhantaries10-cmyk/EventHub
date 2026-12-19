@@ -1,0 +1,31 @@
+$kind: http-request
+name: New Request
+url: http://127.0.0.1:8000/api/events/2/
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Advanced Cybersecurity Conference 2026\",\r
+
+    \    \"description\": \"An updated conference about advanced cybersecurity.\",\r
+
+    \    \"category\": 1,\r
+
+    \    \"organizer\": 1,\r
+
+    \    \"attendees\": [],\r
+
+    \    \"price\": \"60.00\",\r
+
+    \    \"max_capacity\": 200,\r
+
+    \    \"is_active\": true\r
+
+    }"
+auth:
+  type: basic
+  credentials:
+    username: aungaries10@gmail.com
+    password: "{{auth_password_08nt}}"
+order: 2000
